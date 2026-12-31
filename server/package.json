@@ -1,0 +1,1 @@
+{"name":"parcelpulse-server","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"node src/server.js","start":"node src/server.js","test":"node --test tests/unit/*.test.js tests/integration/*.test.js tests/security/*.test.js"}}

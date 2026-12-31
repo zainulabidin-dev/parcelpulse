@@ -1,0 +1,1 @@
+{"buildCommand":"npm run build","functions":{"api/index.js":{"maxDuration":30}},"installCommand":"npm install --include=dev","outputDirectory":"client/dist","rewrites":[{"destination":"/api/index.js","source":"/api/(.*)"},{"destination":"/index.html","source":"/(.*)"}]}
